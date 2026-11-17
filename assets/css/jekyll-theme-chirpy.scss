@@ -129,3 +129,21 @@
 #back-to-top:hover {
   color: #2bb98a;
 }
+
+/* 文章里的交互式 demo：iframe 由文章里的脚本按内容高度撑开，
+   下面的高度只是脚本没跑起来时的兜底 */
+.mlp-demo {
+  margin: 1.4rem 0 1rem;
+}
+.mlp-demo iframe {
+  display: block;
+  width: 100%;
+  height: 720px;
+  border: 0;
+  background: transparent;
+}
+@media (max-width: 768px) {
+  .mlp-demo iframe {
+    height: 1060px;
+  }
+}
