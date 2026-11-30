@@ -15,6 +15,7 @@
 | 次数 | 主题 | 使用工具 | 提交日期 | 截止 | 正文 |
 |:--:|:--|:--|:--:|:--:|:--|
 | 01 | AI 编程工具四选一 | WorkBuddy / Trae / Claude | 2026-10-08 | 2026-10-08 | [hw01 →](_posts/2026-10-08-assignment-01-ai-coding-tools.md) |
+| 02 | 中国跳棋 AI | Codex / Claude | 2026-11-30 | 2026-11-30 | [hw02 →](_posts/2026-11-30-chinese-checkers-ai.md) |
 
 正文直接在 GitHub 上点开就是排版好的页面。想看带归档、带标签的版本，去 [在线站点](https://liuzr-523.github.io)。
 
