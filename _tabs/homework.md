@@ -16,7 +16,7 @@ order: 0
 | # | 作业 | 发布日期 | 截止 | 主要工具 | 状态 |
 |:--:|:-----|:---------|:-----|:---------|:----:|
 {% for p in hw_posts -%}
-| {{ forloop.index }} | [{{ p.title }}]({{ p.url | relative_url }}) | {{ p.date | date: "%Y-%m-%d" }} | {{ p.hw_due }} | {{ p.hw_tool }} | {% if p.hw_status == "done" %}完成{% elsif p.hw_status == "wip" %}进行中{% else %}待补{% endif %} |
+| {{ p.hw_seq | plus: 0 }} | [{{ p.title }}]({{ p.url | relative_url }}) | {{ p.date | date: "%Y-%m-%d" }} | {{ p.hw_due }} | {{ p.hw_tool }} | {% if p.hw_status == "done" %}完成{% elsif p.hw_status == "wip" %}进行中{% else %}待补{% endif %} |
 {% endfor %}
 
 记录在下面这张表，下面是每次作业怎么发。

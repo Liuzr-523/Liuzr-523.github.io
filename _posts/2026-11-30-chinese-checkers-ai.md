@@ -1,7 +1,7 @@
 ---
 # ── 作业元数据 ────────────────────────────────────
 hw: true
-hw_seq: "02"
+hw_seq: "03"
 hw_course: 人工智能概论
 hw_assigned: 2026-11-18
 hw_due: 2026-11-30
@@ -9,10 +9,10 @@ hw_tool: Codex / Claude
 hw_status: done
 
 # ── 常规博客字段 ───────────────────────────────────
-title: 第 2 次作业 - 中国跳棋 AI
+title: 第 3 次作业 - 中国跳棋 AI
 date: 2026-11-30 22:10:00 +0800
 categories: [人工智能概论作业]
-tags: [作业02, 中国跳棋, 博弈, Alpha-Beta, AlphaZero]
+tags: [作业03, 中国跳棋, 博弈, Alpha-Beta, AlphaZero]
 toc: true
 ---
 
