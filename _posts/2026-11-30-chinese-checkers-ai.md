@@ -60,6 +60,8 @@ python3 gui.py
 
 Python 参考搜索不用编译；神经网络需要本机模型，模型和棋谱比较大，没放进仓库，README 里有说明。
 
+代码、完整说明和启动脚本在 [Liuzr-523/chinese-checkers](https://github.com/Liuzr-523/chinese-checkers)。
+
 ### 2.2 三个月里跑过的版本
 
 项目从 8 月底做到 11 月，主线是：规则 → 搜索 → 评估函数 → 神经网络 → 自对弈 → 外部引擎。
